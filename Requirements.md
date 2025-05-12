@@ -6,6 +6,7 @@ An about page, and links to my school projects, and personal projects.
 
 The projects will be:
 * CS 345: NN research
+* CS 370: Final Project
 * CS 253: Data Structure
 * CS 320: Algorithms
 * Personal: Single page mobile web app.
